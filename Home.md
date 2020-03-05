@@ -1,4 +1,6 @@
-Welcome to the [Makeables](https://makeables.herokuapp.com/?#/login) wiki!
+Welcome to the Makeables wiki!
+
+[Makeables Live](https://makeables.herokuapp.com/?#/login)
 
 # Makeables Design Documents
 
