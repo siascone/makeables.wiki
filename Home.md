@@ -1,4 +1,4 @@
-Welcome to the makeables wiki!
+Welcome to the [Makeables](https://makeables.herokuapp.com/?#/login) wiki!
 
 # Makeables Design Documents
 
@@ -7,3 +7,4 @@ Welcome to the makeables wiki!
 * [Frontend Routes](https://github.com/siascone/makeable/wiki/frontend-routes)
 * [MVP List](https://github.com/siascone/makeable/wiki/MVP-List)
 * [Sample State](https://github.com/siascone/makeable/wiki/Sample-State)
+
