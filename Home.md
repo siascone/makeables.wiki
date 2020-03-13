@@ -4,9 +4,9 @@ Welcome to the Makeables wiki!
 
 # Makeables Design Documents
 
-* [Backend Routes](https://github.com/siascone/makeable/wiki/backend-routes)
-* [Database Schema](https://github.com/siascone/makeable/wiki/Database-Schema)
-* [Frontend Routes](https://github.com/siascone/makeable/wiki/frontend-routes)
-* [MVP List](https://github.com/siascone/makeable/wiki/MVP-List)
-* [Sample State](https://github.com/siascone/makeable/wiki/Sample-State)
+* [Backend Routes](https://github.com/siascone/makeables/wiki/backend-routes)
+* [Database Schema](https://github.com/siascone/makeables/wiki/database-schema)
+* [Frontend Routes](https://github.com/siascone/makeables/wiki/frontend-routes)
+* [MVP List](https://github.com/siascone/makeables/wiki/MVP-List)
+* [Sample State](https://github.com/siascone/makeables/wiki/sample-state)
 
