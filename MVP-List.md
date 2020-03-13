@@ -1,6 +1,6 @@
 Makeables, an Instructables clone, is an instructional web application that specializes in user created and published DIY projects and tutorials.
 
-### 1. Hosting on Heroku (XX/XX/2020)
+### 1. Hosting on Heroku (03/04/2020)
 ### 2. New account creation, login, and guest/demo login (03/04/2020, 2.5 days)
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
