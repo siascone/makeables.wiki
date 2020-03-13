@@ -14,7 +14,7 @@ Makeables, an Instructables clone, is an instructional web application that spec
 * Logged in users can reply to comments
 * Logged in users can ask questions
 * Logged in users can reply to questions
-### 5. Adding Photos and Videos to Projects (03/11/2020, 2 days)
+### 5. Adding Photos to Projects (03/11/2020, 2 days)
 * Logged in users can add photos to projects
 * Logged in users can add videos to projects
 ### 6. Searching Projects by Keyword (03/13/2020, 2 days)
